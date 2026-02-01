@@ -1,7 +1,7 @@
 canvas = document.getElementById("scene");
 const ctx = canvas.getContext("2d");
 
-let zOffset = 2;
+let zOffset = 1.5;
 let aspect = 1;
 let baseVBO = null;
 let renderedVBO = null;
